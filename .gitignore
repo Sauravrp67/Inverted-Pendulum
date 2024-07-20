@@ -1,0 +1,45 @@
+# Local backup of the original physical demonstration
+/.local-archive/
+
+# Build artifacts
+build/
+/tests/
+assets/videos/*
+!assets/videos/
+!assets/videos/pid-comparison.webp
+!assets/videos/lead-comparison.webp
+!assets/videos/lqr-comparison.webp
+!assets/videos/mpc-comparison.webp
+*.gif
+.pio/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Vendored toolchains and Arduino cores
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+*.so
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+.agents/
+.codex/
+
+.gitignore
+simulation/showcase.py
+tools/draw_system.py
+controllers/mpc/README.md
+CONTRIBUTING.md

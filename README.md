@@ -266,7 +266,7 @@ with angles in rad and angular velocities in rad/s. Swing-up is not reactivated 
 
 ### PID
 
-![PID comparison](https://github.com/user-attachments/assets/e37ce06b-3120-4d02-b126-30b784039d7f)
+![PID comparison](assets/videos/pid-comparison.webp)
 
 A PID with filtered derivative and conditional integration maps tilt error directly to step rate:
 
@@ -310,7 +310,7 @@ e_k=q_{\mathrm{meas},k}+\mathrm{clip}(0.025\bar u_k,-0.04,0.04).
 
 ### Lead Compensation
 
-![Lead comparison](https://github.com/user-attachments/assets/125cc572-692d-4485-964c-32c45e76c975)
+![Lead comparison](assets/videos/lead-comparison.webp)
 
 The compensator maps tilt error to step-rate acceleration, which is integrated into a rate command. The unsaturated error-to-rate transfer function is
 
@@ -333,7 +333,7 @@ Both regulation objectives use the same outer-loop architecture as PID.
 
 ### LQR
 
-![LQR comparison](https://github.com/user-attachments/assets/859b35ce-4f7d-4d5e-beea-d6c188457e40)
+![LQR comparison](assets/videos/lqr-comparison.webp)
 
 Discrete LQR minimises the infinite-horizon quadratic cost:
 
@@ -368,7 +368,7 @@ The commanded field velocity $u_k$ is converted to steps/s and saturated. Input 
 
 ### Linear MPC
 
-![MPC comparison](https://github.com/user-attachments/assets/ab284cd8-d763-4a89-8d93-d7dac2da64d2)
+![MPC comparison](assets/videos/mpc-comparison.webp)
 
 Linear MPC optimises $N=100$ independent field-velocity commands over a 1 s prediction horizon:
 
